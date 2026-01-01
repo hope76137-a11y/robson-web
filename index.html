@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Robson Web – Funny Video Vault</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>😂 Funny Video Vault</h1>
+  <p class="brand">Powered by <b>Robson Web</b></p>
+
+  <!-- SIGNUP -->
+  <div id="signup" class="box">
+    <h2>Welcome 👋</h2>
+    <input id="username" placeholder="Your name">
+    <select id="favCategory">
+      <option value="">Choose category</option>
+      <option>Memes</option>
+      <option>Fails</option>
+      <option>Animals</option>
+      <option>Sports</option>
+    </select>
+    <button onclick="signup()">Enter</button>
+  </div>
+
+  <!-- APP -->
+  <div id="app" class="box hidden">
+    <input id="title" placeholder="Video title">
+    <input id="url" placeholder="YouTube link">
+    <select id="category">
+      <option>Memes</option>
+      <option>Fails</option>
+      <option>Animals</option>
+      <option>Sports</option>
+    </select>
+    <button onclick="addVideo()">Add Video</button>
+  </div>
+
+  <div id="videos" class="videos"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
